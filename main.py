@@ -30,6 +30,6 @@ def split_image(image_path, output_folder, grid_size=7):
     print(f"Готово: {index} кусочков (7x7) сохранено в {output_folder}")
 
 # Укажите названия ваших 3 исходных файлов
-split_image("photo1.jpg", "images/puzzle1", grid_size=7)
-split_image("photo2.jpg", "images/puzzle2", grid_size=7)
-split_image("photo3.jpg", "images/puzzle3", grid_size=7)
+split_image("images/puzzle1.jpg", "images/puzzle1", grid_size=7)
+split_image("images/puzzle2.jpg", "images/puzzle2", grid_size=7)
+split_image("images/puzzle3.jpg", "images/puzzle3", grid_size=7)
