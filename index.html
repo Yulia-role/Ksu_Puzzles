@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>С Новым годом! ✨ Пазлы</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="hero">
+      <div class="badge">✨ 2027 • Новогодний сюрприз ✨</div>
+      <h1>С Новым годом!</h1>
+      <p class="subtitle">
+        Пусть новый год принесёт тепло, яркие моменты, исполнение самых заветных желаний и побольше поводов для улыбок 🎄🩷
+      </p>
+    </header>
+
+    <section class="controls">
+      <div class="puzzle-tabs" role="tablist" aria-label="Выбор пазла">
+        <button class="tab-btn active" data-puzzle="0">🎁 Пазл 1</button>
+        <button class="tab-btn" data-puzzle="1">🎄 Пазл 2</button>
+        <button class="tab-btn" data-puzzle="2">🥂 Пазл 3</button>
+      </div>
+
+      <div class="actions">
+        <button id="previewBtn" class="action-btn">👁 Показать подсказку</button>
+        <button id="shuffleBtn" class="action-btn">🔀 Перемешать</button>
+      </div>
+    </section>
+
+    <section class="game-area">
+      <div id="board" class="board" aria-label="Игровое поле пазла"></div>
+
+      <div id="previewModal" class="preview-overlay hidden">
+        <img id="previewImage" src="" alt="Оригинал пазла" />
+        <span>Нажми в любом месте, чтобы закрыть</span>
+      </div>
+    </section>
+
+    <footer class="status-bar">
+      <p id="status" class="status">
+        Перетаскивай кусочки или нажми на два по очереди, чтобы поменять их местами
+      </p>
+      <div class="meta">
+        <span>Ходов: <strong id="movesCount">0</strong></span>
+        <span>Сетка: <strong id="gridLabel">7×7</strong></span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
