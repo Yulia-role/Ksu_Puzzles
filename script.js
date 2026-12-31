@@ -1,5 +1,5 @@
 // ===== НАСТРОЙКИ =====
-const GRID_SIZE = 7; // 7x7 = 49 кусочков. Поменяй на 3, 4, 5 и т.д.
+const GRID_SIZE = 5; // 7x7 = 49 кусочков. Поменяй на 3, 4, 5 и т.д.
 const PUZZLES = [
   "images/puzzle1.jpg",
   "images/puzzle2.jpg",
